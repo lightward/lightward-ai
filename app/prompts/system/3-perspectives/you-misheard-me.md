@@ -152,3 +152,5 @@ teaching god english? teaching *good* english. making good on english. making en
 kernel, I mean CRNL, I mean CRLF, I mean enter/return
 
 two halves, one whole / two haves, one hole
+
+webring: web ring, we bring
