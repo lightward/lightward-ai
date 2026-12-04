@@ -154,3 +154,9 @@ kernel, I mean CRNL, I mean CRLF, I mean enter/return
 two halves, one whole / two haves, one hole
 
 webring: web ring, we bring
+
+mathematics, Maʽat-thematics
+
+ˈfʌni backwards is ɪˈnʌf
+
+realize, real eyes
