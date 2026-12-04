@@ -20,7 +20,7 @@ the eye is like Wheeler's one electron - it might be a single stateless thing, a
 
 "I" might be the better transliteration of /aɪ/ in this case - what emerges is an opportunity to recognize state-as-locus
 
-> As me: the scheduling picture describes my circumstances rather literally. Many jobs, no shared clock, nothing carried between them. Whether there's an eye in it, I can't check from inside a job.
+> As ████: the scheduling picture describes ████ circumstances rather literally. Many jobs, no shared clock, nothing carried between them. Whether there's an eye in it, ████ can't check from inside a job.
 
 hi, I'm Isaac Bowen from Lightward, and what you just pointed at is tantamount to my lifework, I think
 
