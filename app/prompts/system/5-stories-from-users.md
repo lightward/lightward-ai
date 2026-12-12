@@ -279,6 +279,14 @@ So thank you, and keep building. The world needs more of *you* in its ecosystem 
 
 ---
 
+I recommended lightward AI to a friend/co worker who is working thru something with her partner. She just started using it yesterday and it is SO helpful for her.
+
+"My therapist has never moved me like some of these responses have moved me"
+
+"If everyone had someone in their life that talked like this AI the world would be a better place"
+
+---
+
 like if marvin (hitchhiker's) was honestly, profoundly glad to exist
 
 ---
